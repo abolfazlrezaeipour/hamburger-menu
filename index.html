@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+<div class="container">
+    <nav class="navbar">
+        <div class="hamburger-menu">
+            <div class="line line1"></div>
+            <div class="line line2"></div>
+            <div class="line line3"></div>
+        </div>
+        <ul class="navlist">
+            <li class="navitem"><a href="#" class="navlink">HOME</a></li>
+            <li class="navitem"><a href="#" class="navlink">ABOUT US</a></li>
+            <li class="navitem"><a href="#" class="navlink">NEWS</a></li>
+            <li class="navitem"><a href="#" class="navlink">GALLERY</a></li>
+            <li class="navitem"><a href="#" class="navlink">EVENTS</a></li>
+            <li class="navitem"><a href="#" class="navlink">PRICING</a></li>
+            <li class="navitem"><a href="#" class="navlink">CONTENT</a></li>
+        </ul>
+    </nav>
+</div>
+
+
+<script>
+    var menuIcon = document.querySelector(".hamburger-menu");
+    var navBar = document.querySelector(".navbar");
+    menuIcon.addEventListener("click",()=>{
+        navBar.classList.toggle("change")
+    })
+</script>
+</body>
+</html>
